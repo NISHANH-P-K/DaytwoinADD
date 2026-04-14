@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>📜 History</h1>
+
+<a href="/" class="nav-btn">⬅ Back</a>
+
+<div class="history-controls">
+    <button onclick="filterData('all')">All</button>
+    <button onclick="filterData('Spam')">Spam</button>
+    <button onclick="filterData('Not Spam')">Not Spam</button>
+</div>
+
+<div id="historyList" class="history-list"></div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<script>
+    window.onload = loadHistory;
+</script>
+
+</body>
+</html>

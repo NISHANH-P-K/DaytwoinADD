@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spam Shield</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>🛡 Spam Shield</h1>
+
+<a href="/history_page" class="nav-btn">📜 View History</a>
+
+<div class="chat-box">
+    <textarea id="message" placeholder="Enter message..."></textarea>
+    <button onclick="detectSpam()">Detect</button>
+</div>
+
+<div id="result"></div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
