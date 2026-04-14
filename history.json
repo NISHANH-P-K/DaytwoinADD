@@ -1,0 +1,32 @@
+[
+    {
+        "message": "click the link for cash price",
+        "result": "Spam \u274c",
+        "time": "2026-04-10 10:09:17.180794"
+    },
+    {
+        "message": "click the link for cash pricehello\n\n",
+        "result": "Spam \u274c",
+        "time": "2026-04-10 10:21:28.229489"
+    },
+    {
+        "message": "click the link for money",
+        "result": "Not Spam \u2705",
+        "time": "2026-04-10 10:23:33.364905"
+    },
+    {
+        "message": "click the link for cash\n",
+        "result": "Spam \u274c",
+        "time": "2026-04-10 10:23:55.811580"
+    },
+    {
+        "message": "click the link for cash\n",
+        "result": "Spam \u274c",
+        "time": "2026-04-10 10:23:56.836036"
+    },
+    {
+        "message": "click the link for money\n",
+        "result": "Not Spam \u2705",
+        "time": "2026-04-10 10:24:05.375795"
+    }
+]
